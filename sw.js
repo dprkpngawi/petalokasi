@@ -3,7 +3,7 @@
    - halaman & kode aplikasi: ambil versi terbaru dari jaringan, cadangan dari cache (offline)
    - library, data, logo: dari cache (berversi ?v=…)
    - ubin citra satelit: disimpan di cache (maks. ±4000 ubin) agar area yang sama tampil instan */
-const VERSION = '2026.11.20';
+const VERSION = '2026.12.01';
 const APP_CACHE = 'peta-app-' + VERSION;
 const TILE_CACHE = 'peta-tiles-v1';
 const CORE = ['./', 'index.html', 'lib/leaflet/leaflet.js', 'lib/leaflet/leaflet.css', 'lib/leaflet-geoman.min.js', 'lib/leaflet-geoman.css', 'assets/logo-ngawi.js'];
